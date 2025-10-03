@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<advices>
+    <advice>Rest</advice>
+    <advice>Drink plenty of fluids</advice>
+    <advice>Take medication as prescribed</advice>
+    <advice>Avoid alcohol</advice>
+    <advice>Follow up after 1 week</advice>
+    <advice>Exercise regularly</advice>
+    <advice>Eat a balanced diet</advice>
+    <advice>Avoid smoking</advice>
+    <advice>Reduce stress</advice>
+    <advice>Get enough sleep</advice>
+    <advice>Monitor blood sugar</advice>
+    <advice>Monitor blood pressure</advice>
+    <advice>Avoid heavy lifting</advice>
+    <advice>Apply heat/cold as needed</advice>
+    <advice>Return if symptoms worsen</advice>
+</advices>

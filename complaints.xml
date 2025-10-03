@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<complaints>
+    <complaint>Fever</complaint>
+    <complaint>Cough</complaint>
+    <complaint>Headache</complaint>
+    <complaint>Chest pain</complaint>
+    <complaint>Abdominal pain</complaint>
+    <complaint>Nausea</complaint>
+    <complaint>Vomiting</complaint>
+    <complaint>Diarrhea</complaint>
+    <complaint>Constipation</complaint>
+    <complaint>Dizziness</complaint>
+    <complaint>Shortness of breath</complaint>
+    <complaint>Fatigue</complaint>
+    <complaint>Loss of appetite</complaint>
+    <complaint>Weight loss</complaint>
+    <complaint>Insomnia</complaint>
+</complaints>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instructions>
+    <instruction>Take with food</instruction>
+    <instruction>Take on empty stomach</instruction>
+    <instruction>Take before meals</instruction>
+    <instruction>Take after meals</instruction>
+    <instruction>Take with water</instruction>
+    <instruction>Avoid alcohol</instruction>
+    <instruction>Avoid driving</instruction>
+    <instruction>Complete the course</instruction>
+    <instruction>Do not crush</instruction>
+    <instruction>Shake well before use</instruction>
+    <instruction>Store in cool place</instruction>
+    <instruction>Keep away from children</instruction>
+    <instruction>For external use only</instruction>
+    <instruction>Apply thinly</instruction>
+    <instruction>Avoid contact with eyes</instruction>
+</instructions>

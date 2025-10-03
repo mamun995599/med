@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<findings>
+    <finding>Weight</finding>
+    <finding>BMI</finding>
+    <finding>Blood Pressure</finding>
+    <finding>SpO2</finding>
+    <finding>Body Temperature</finding>
+    <finding>Heart Rate</finding>
+    <finding>Respiratory Rate</finding>
+    <finding>Blood Sugar</finding>
+    <finding>Hemoglobin</finding>
+    <finding>WBC Count</finding>
+    <finding>Platelet Count</finding>
+    <finding>Urine Output</finding>
+    <finding>Pain Scale</finding>
+    <finding>Oxygen Flow</finding>
+    <finding>ECG</finding>
+</findings>

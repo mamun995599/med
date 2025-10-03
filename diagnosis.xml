@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagnoses>
+    <diagnosis>Upper respiratory tract infection</diagnosis>
+    <diagnosis>Pneumonia</diagnosis>
+    <diagnosis>Gastroenteritis</diagnosis>
+    <diagnosis>Urinary tract infection</diagnosis>
+    <diagnosis>Hypertension</diagnosis>
+    <diagnosis>Type 2 diabetes</diagnosis>
+    <diagnosis>Coronary artery disease</diagnosis>
+    <diagnosis>Asthma</diagnosis>
+    <diagnosis>COPD</diagnosis>
+    <diagnosis>Osteoarthritis</diagnosis>
+    <diagnosis>Migraine</diagnosis>
+    <diagnosis>Depression</diagnosis>
+    <diagnosis>Anxiety disorder</diagnosis>
+    <diagnosis>Gastritis</diagnosis>
+    <diagnosis>Peptic ulcer</diagnosis>
+</diagnoses>

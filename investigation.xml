@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<investigations>
+    <investigation>CBC</investigation>
+    <investigation>Blood sugar</investigation>
+    <investigation>Lipid profile</investigation>
+    <investigation>Liver function test</investigation>
+    <investigation>Kidney function test</investigation>
+    <investigation>Thyroid function test</investigation>
+    <investigation>Chest X-ray</investigation>
+    <investigation>ECG</investigation>
+    <investigation>Echocardiogram</investigation>
+    <investigation>Ultrasound abdomen</investigation>
+    <investigation>CT scan</investigation>
+    <investigation>MRI</investigation>
+    <investigation>Urine test</investigation>
+    <investigation>Stool test</investigation>
+</investigations>

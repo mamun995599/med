@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<follow_ups>
+    <follow_up>After 1 week</follow_up>
+    <follow_up>After 2 weeks</follow_up>
+    <follow_up>After 1 month</follow_up>
+    <follow_up>After 3 months</follow_up>
+    <follow_up>After 6 months</follow_up>
+    <follow_up>After 1 year</follow_up>
+    <follow_up>As needed</follow_up>
+    <follow_up>When symptoms improve</follow_up>
+    <follow_up>When symptoms worsen</follow_up>
+    <follow_up>After completing medication</follow_up>
+    <follow_up>After test results</follow_up>
+    <follow_up>For further evaluation</follow_up>
+    <follow_up>For procedure</follow_up>
+    <follow_up>For surgery</follow_up>
+    <follow_up>For referral</follow_up>
+</follow_ups>
